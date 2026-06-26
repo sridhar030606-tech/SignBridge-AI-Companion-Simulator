@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.venv/
+src/ml/*.csv
+src/ml/*.keras
+src/ml/*.h5
+public/model/
+.ipynb_checkpoints/
+__pycache__/

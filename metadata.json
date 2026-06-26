@@ -1,0 +1,6 @@
+{
+  "name": "SignBridge Mobile Blueprint & Simulator",
+  "description": "Comprehensive production-ready blueprint, system architecture documentation, and interactive hand-landmark translation simulator for the SignBridge offline mobile app.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
